@@ -216,8 +216,8 @@ def plot_tornado_from_one_way_excel(
 
 
 plot_tornado_from_one_way_excel(
-    input_excel="one_way_sensitivity_results.xlsx",
-    output_image="tornado_full_with_table.png",
+    input_excel="261003_one_way_sensitivity_results.xlsx",
+    output_image="261003_tornado_full_with_table.png",
     top_n=17,
     exclude_parameters=None
 )

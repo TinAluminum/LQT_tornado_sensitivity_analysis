@@ -171,7 +171,7 @@ def run_one_way_sensitivity_analysis(
 parameters_oneway = {
     "Genetic testing cost-Proband": ("Genetic!AF4", [12000, 16000, 32000]),
     "Family variant testing": ("Genetic!AF5", [2500, 4500, 6000]),
-    "Beta Balocker": ("Genetic!AF8", [800, 1095, 1200]),
+    "Beta Blocker": ("Genetic!AF8", [800, 1095, 1200]),
     "ICD implant": ("Genetic!AF9", [200000, 296000, 600000]),
     "ICD follow-up": ("Genetic!AF10", [2000, 3200, 6000]),
     "Discount Rate": ("Genetic!AF11", [1, 2, 3]),
@@ -179,11 +179,11 @@ parameters_oneway = {
     "Gene positivity rate": ("Genetic!AH1", [0.6, 0.75, 0.9]),
     "Gene false positive rate": ("Genetic!AJ1", [0.05, 0.10, 0.15]),
     "Pretest Probability-Relative": ("Genetic!AF2", [0.3, 0.50, 0.8]),
-    "Minor symptom rate": ("Genetic!M5", [0, 0.05, 0.1]),
-    "Major symptom rate": ("Genetic!N2", [0, 0.008, 0.016]),
+    "Minor symptom rate": ("Genetic!M2", [0.01, 0.05, 0.1]),
+    "Major symptom rate": ("Genetic!N2", [0.001, 0.008, 0.016]),
     "Death Rate LQTS Baseline": ("Genetic!O2", [0.003, 0.004, 0.005]),
     "Beta Blocker Effectiveness": ("Genetic!N7", [0.3, 0.5, 0.7]),
-    "ICD Effectiveness": ("Genetic!N8", [0.7, 0.9, 0.99]),
+    "ICD Effectiveness": ("Genetic!N8", [0.81, 0.9, 0.99]),
     "QALY-Beta block": ("Genetic!AI4", [0.95, 0.96, 0.99]),
     "QALY-ICD": ("Genetic!AI5", [0.93, 0.94, 0.95]),
 }

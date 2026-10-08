@@ -181,16 +181,16 @@ parameters_oneway = {
     "Pretest Probability-Relative": ("Genetic!AF2", [0.3, 0.50, 0.8]),
     "Minor symptom rate": ("Genetic!M2", [0.01, 0.05, 0.1]),
     "Major symptom rate": ("Genetic!N2", [0.001, 0.008, 0.016]),
-    "Death Rate LQTS Baseline": ("Genetic!O2", [0.003, 0.004, 0.005]),
+    "Death Rate LQTS Baseline": ("Genetic!O2", [0.002, 0.004, 0.01]),
     "Beta Blocker Effectiveness": ("Genetic!N7", [0.3, 0.5, 0.7]),
     "ICD Effectiveness": ("Genetic!N8", [0.81, 0.9, 0.99]),
-    "QALY-Beta block": ("Genetic!AI4", [0.95, 0.96, 0.99]),
+    "QALY-Beta block": ("Genetic!AI4", [0.95, 0.96, 0.97]),
     "QALY-ICD": ("Genetic!AI5", [0.93, 0.94, 0.95]),
 }
 
 run_one_way_sensitivity_analysis(
     parameters=parameters_oneway,
     input_excel="261003_Use MatrixMultiply.xlsx",
-    output_excel="261003_one_way_sensitivity_results.xlsx",
+    output_excel="261007_one_way_sensitivity_results.xlsx",
     visible=True
 )

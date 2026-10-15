@@ -167,15 +167,18 @@ def run_one_way_sensitivity_analysis(
         print("\nExcel closed.")
 
 
+# =========================================================
+# SET MARKOV CHAIN PARAMETERS HERE
+# =========================================================
 
 parameters_oneway = {
-    "Genetic testing cost-Proband": ("Genetic!AF4", [12000, 16000, 32000]),
-    "Family variant testing": ("Genetic!AF5", [2500, 4500, 6000]),
-    "Beta Blocker": ("Genetic!AF8", [800, 1095, 1200]),
-    "ICD implant": ("Genetic!AF9", [200000, 296000, 600000]),
-    "ICD follow-up": ("Genetic!AF10", [2000, 3200, 6000]),
-    "Discount Rate": ("Genetic!AF11", [1, 2, 3]),
-    "Relative per Proband": ("Genetic!AF1", [1, 4, 10]),
+    "Genetic testing cost-Proband": ("Genetic!AF4", [10_000, 21_300, 27_000]),
+    "Family variant testing": ("Genetic!AF5", [2_000, 3_100, 4_500]),
+    "Beta Blocker": ("Genetic!AF8", [800, 1_095, 1_200]),
+    "ICD implant": ("Genetic!AF9", [200_000, 296_000, 600_000]),
+    "ICD follow-up": ("Genetic!AF10", [2_000, 3_200, 6_000]),
+    "Discount Rate": ("Genetic!AF11", [0, 3, 6]),
+    "Relative per Proband": ("Genetic!AF1", [2, 4, 20]),
     "Gene positivity rate": ("Genetic!AH1", [0.6, 0.75, 0.9]),
     "Gene false positive rate": ("Genetic!AJ1", [0.05, 0.10, 0.15]),
     "Pretest Probability-Relative": ("Genetic!AF2", [0.3, 0.50, 0.8]),
@@ -191,6 +194,6 @@ parameters_oneway = {
 run_one_way_sensitivity_analysis(
     parameters=parameters_oneway,
     input_excel="261003_Use MatrixMultiply.xlsx",
-    output_excel="261008aDR1percent_one_way_sensitivity_results.xlsx",
+    output_excel="261015_one_way_sensitivity_results.xlsx",
     visible=True
 )

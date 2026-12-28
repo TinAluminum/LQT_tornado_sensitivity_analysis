@@ -1,4 +1,8 @@
 from project_paths import result_path
+
+if __name__ == "__main__":
+    print("Loading xlwings and pandas...", flush=True)
+
 import xlwings as xw
 import pandas as pd
 from pathlib import Path
@@ -37,7 +41,9 @@ def run_one_way_sensitivity_analysis(
     file_path = Path(__file__).parent / input_excel
     output_path = result_path(output_excel)
 
+    print("Starting Excel...", flush=True)
     app = xw.App(visible=visible, add_book=False)
+    print(f"Opening {file_path.name}...", flush=True)
     wb = app.books.open(str(file_path))
 
     cost_results = []
@@ -48,6 +54,7 @@ def run_one_way_sensitivity_analysis(
         # STEP 1: SET ALL PARAMETERS TO MEAN VALUES
         # =====================================================
 
+        print("Setting baseline inputs and calculating...", flush=True)
         for param_name, (cell_ref, values) in parameters.items():
             min_val, mean_val, max_val = values
             sheet_name, cell = split_cell_reference(cell_ref)
@@ -191,9 +198,10 @@ parameters_oneway = {
     "QALY-ICD": ("Genetic!AI5", [0.93, 0.94, 0.95]),
 }
 
-run_one_way_sensitivity_analysis(
-    parameters=parameters_oneway,
-    input_excel="261003_Use MatrixMultiply.xlsx",
-    output_excel="261015_one_way_sensitivity_results.xlsx",
-    visible=True
-)
+if __name__ == "__main__":
+    run_one_way_sensitivity_analysis(
+        parameters=parameters_oneway,
+        input_excel="261228_Use MatrixMultiply.xlsx",
+        output_excel="261228_one_way_sensitivity_results.xlsx",
+        visible=True
+    )
